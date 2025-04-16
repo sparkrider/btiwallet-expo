@@ -1,0 +1,81 @@
+const tintColorLight = "#04A300";
+const tintColorDark = "#FFFFFF";
+const mainGreen = "#17b500";
+
+export default {
+  light: {
+    text: "#000000",
+    background: "#FFFFFF",
+    tint: tintColorLight,
+    tabIconDefault: "#262B63",
+    tabIconSelected: tintColorLight,
+    primary: "#04A300",
+    playground: "#F9F9F9",
+
+    ////Custom Colors///////////////////////////////////////////////////
+    navBarIcon: "#3A3A3A",
+    fiat: "#3A3A3A",
+    walletButton: "#F4F4F6",
+    minusPercentage: "#0aa134",
+    plusPercentage: "#f42929",
+    border: mainGreen,
+    error: "#f42929",
+    success: "#0aa134",
+    shadow: "#000000",
+    contactAddress: "#3A3A3A",
+    icons: "#1AFF1A",
+    warningBox: "#F54141",
+    button: mainGreen,
+
+    ///////////////////////
+    colorDarkgray: "#999b99",
+    colorBlack: "#000",
+    colorForestgreen: "#0aa134",
+    colorGray: "#272729",
+    colorWhitesmoke: "#f4f4f6",
+    colorRed: "#f42929",
+    colorLime_100: "#00ff00",
+    colorLime_200: "rgba(0, 255, 0, 0.33)",
+    colorGray_100: "#272729",
+    colorGray_200: "#020202",
+    grayColor: "#3a3a3a",
+    grayColorNew: "#636363",
+  },
+  dark: {
+    text: "#FFFFFF",
+    background: "#000000",
+    tint: tintColorDark,
+    tabIconDefault: "#262B63",
+    tabIconSelected: tintColorDark,
+    primary: "#04A300",
+    playground: "#171717",
+    ////Custom Colors///////////////////////////////////////////////////
+    navBarIcon: "#C6C2C2",
+    fiat: "#C6C2C2",
+    walletButton: "#171717",
+    minusPercentage: "#0aa134",
+    plusPercentage: "#f42929",
+    border: mainGreen,
+    error: "#f42929",
+    success: "#00ff00",
+    shadow: "#FFFFFF",
+    contactAddress: "#c6c2c2",
+    icons: "#1AFF1A",
+    warningBox: "#F54141",
+    button: mainGreen,
+
+    ///////////////////////
+    colorDarkgray: "#999b99",
+    colorBlack: "#000",
+    colorForestgreen: "#0aa134",
+    colorGray: "#272729",
+    colorWhitesmoke: "#f4f4f6",
+    colorRed: "#f42929",
+    colorLime_100: "#00ff00",
+    colorLime_200: "rgba(0, 255, 0, 0.33)",
+    colorGray_100: "#272729",
+    colorGray_200: "#020202",
+    grayColor: "#3a3a3a",
+    grayColorNew: "#636363",
+  },
+};
