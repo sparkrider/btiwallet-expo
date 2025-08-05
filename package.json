@@ -80,7 +80,7 @@
     "web3": "^4.5.0",
     "web3-core": "^4.3.2",
     "web3-validator": "^2.0.4",
-    "yup": "^1.2.0"
+    "yup": "^1.7.0"
   },
   "devDependencies": {
     "@babel/core": "^7.24.0",
