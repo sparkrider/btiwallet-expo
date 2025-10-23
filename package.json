@@ -19,7 +19,7 @@
     "@moralisweb3/common-evm-utils": "^2.25.0",
     "@react-native-async-storage/async-storage": "1.23.1",
     "@react-navigation/native": "^6.0.2",
-    "@reduxjs/toolkit": "^1.9.7",
+    "@reduxjs/toolkit": "^2.9.2",
     "bip32": "^4.0.0",
     "bip39": "^3.1.0",
     "bs58": "^5.0.0",
